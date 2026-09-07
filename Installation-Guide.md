@@ -13,7 +13,7 @@ Choose one of the following methods to install the pack:
 
 ---
 
-## 2. Connecting & First-Time Verification
+## 2. Connecting & First-Time Verification (Now only required for old or buggy versions)
 
 1. Launch the modpack from your launcher.
 2. Join the server. The client will automatically download and sync any missing server-side mods.
